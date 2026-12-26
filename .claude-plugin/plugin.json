@@ -1,0 +1,25 @@
+{
+  "name": "tubemind",
+  "description": "YouTube intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for packaging, scripts and retention, title and thumbnail checks, description linting, and a quality control pipeline that runs before anything is filmed or uploaded.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "homepage": "https://github.com/serayudigital/tubemind",
+  "repository": "https://github.com/serayudigital/tubemind",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "video",
+    "shorts",
+    "titles",
+    "thumbnails",
+    "retention",
+    "scripts",
+    "content",
+    "scoring",
+    "brand",
+    "marketing"
+  ]
+}

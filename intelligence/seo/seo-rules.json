@@ -1,0 +1,49 @@
+{
+  "$comment": "Where the searchable words go on YouTube. Search here means a viewer typing words into YouTube, not a web search engine. No weights are claimed; nobody outside the platform knows them.",
+  "version": "1.0.0",
+  "principle": "Write the words the viewer would type, in the places a viewer reads: the title, the first description lines, the chapter titles, and the spoken script. Hashtags label the video; they do not carry the search terms alone.",
+  "placements": [
+    {
+      "place": "title",
+      "rule": "The search phrase appears as plain language, early enough to survive truncation.",
+      "why": "It is read first, by viewers and by search."
+    },
+    {
+      "place": "description_first_lines",
+      "rule": "The first lines restate the promise with the search words, then links and credits.",
+      "why": "It is the part shown before 'more', and indexed as text."
+    },
+    {
+      "place": "chapters",
+      "rule": "Chapter titles use the viewer's words for each sub-question.",
+      "why": "Chapters are a table of contents a searcher can scan."
+    },
+    {
+      "place": "spoken_script",
+      "rule": "Say the topic words out loud, naturally, in the opening.",
+      "why": "Captions and transcripts start from the audio."
+    },
+    {
+      "place": "hashtags",
+      "rule": "A few specific labels: topic, audience, series name. No wall of generic tags.",
+      "why": "Labels describe; stuffing describes nothing and caps the search score."
+    },
+    {
+      "place": "playlist_and_channel",
+      "rule": "Playlist titles and the channel about text use the same vocabulary as the videos.",
+      "why": "A viewer arriving from search checks whether the channel is about their problem."
+    }
+  ],
+  "keyword_rules": [
+    "Take keywords from audience.md: the viewer's words, not industry words.",
+    "One primary phrase per video, matching the one idea of the video.",
+    "If the phrase cannot be said out loud naturally, it is the wrong phrase.",
+    "Never list keywords the video does not answer. That is bait in text form."
+  ],
+  "checks": [
+    "Primary phrase present in title and description text, not only in hashtags.",
+    "Phrase appears early in the title and description.",
+    "Description still reads as sentences a person would write.",
+    "Chapter timestamps start at 0:00 and increase."
+  ]
+}

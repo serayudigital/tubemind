@@ -1,0 +1,80 @@
+{
+  "$comment": "Retention devices, and what kills each one. Your analytics show your own retention graph; everything here is a check you can run on the draft before filming, not a prediction of that graph.",
+  "version": "1.0.0",
+  "principle": "People leave at the first moment the next stretch becomes predictable, or the moment the video stops paying the title's promise. Retention work is keeping the promise visibly in progress.",
+  "devices": {
+    "promise_confirmation": {
+      "what_it_is": "The opening lines restate the title promise in concrete terms and start paying it.",
+      "check": "Could a viewer who clicked the title say, within the opening, 'yes, this is that video'?",
+      "kills_it": [
+        "channel intro first",
+        "background before the topic",
+        "a different topic than the title"
+      ]
+    },
+    "open_loop": {
+      "what_it_is": "Something is named early and resolved later, chapter by chapter.",
+      "check": "Point at the sentence where each loop closes. If you cannot, the video is baiting.",
+      "kills_it": [
+        "resolving everything in the opening",
+        "never resolving it",
+        "opening loops faster than closing them"
+      ]
+    },
+    "chapter_escalation": {
+      "what_it_is": "Each chapter raises the stakes or the specificity, so later chapters are worth more than early ones.",
+      "check": "Read the chapter titles in order. Would a viewer skip the middle? Then the middle is the problem.",
+      "kills_it": [
+        "the best material first, then filler",
+        "chapters that repeat one point",
+        "a summary chapter"
+      ]
+    },
+    "pattern_interrupt": {
+      "what_it_is": "Something changes: a cut, a prop, a screen, a number, a location, a voice.",
+      "check": "Count the changes with tools/beats.py. A long static stretch is where the click away starts.",
+      "kills_it": [
+        "interrupting so often it reads as nervous",
+        "one change at the start, then a lecture"
+      ]
+    },
+    "information_density": {
+      "what_it_is": "Every section carries something the previous section did not.",
+      "check": "Delete a section on paper. If nothing is lost, delete it in the edit.",
+      "kills_it": [
+        "restating the title",
+        "setup before the point",
+        "two sections saying one thing more politely"
+      ]
+    },
+    "concrete_turn": {
+      "what_it_is": "The moment the general becomes specific: a clause number, a price, a screen, a name.",
+      "check": "Is there a moment where the abstract drops away?",
+      "kills_it": [
+        "the turn living only in the description",
+        "a turn with nothing after it"
+      ]
+    },
+    "payoff": {
+      "what_it_is": "The thing the title promised, delivered in the form promised.",
+      "check": "Does the video deliver the title's promise visibly, before the final stretch?",
+      "kills_it": [
+        "a teaser ending",
+        "a recap instead of a payoff",
+        "saving the answer for a part two"
+      ]
+    },
+    "bridge": {
+      "what_it_is": "The ending hands the viewer to one specific next video that continues the promise.",
+      "check": "Is the next video named with a reason, not 'check out my channel'?",
+      "kills_it": [
+        "a goodbye",
+        "three competing end screens",
+        "asking for a subscribe over the bridge"
+      ]
+    }
+  },
+  "beat_rules": {
+    "note": "tools/beats.py flags long unbroken stretches in a script. The threshold is a writing rule from this pack, not a platform rule."
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "version": "1.0",
+  "note": "Lexicon used by tools/humanizer.py and tools/detector.py. Replacements are plain English and keep the sentence grammatical. An empty replacement deletes the phrase. The last block is YouTube slop: phrases that read as generated scripts, intros and descriptions. Edit freely; it is meant to be yours.",
+  "invisible": [
+    {
+      "cp": "U+200B",
+      "name": "ZERO WIDTH SPACE",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200D",
+      "name": "ZERO WIDTH JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+2060",
+      "name": "WORD JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+FEFF",
+      "name": "ZERO WIDTH NO-BREAK SPACE / BOM",
+      "action": "delete"
+    },
+    {
+      "cp": "U+00AD",
+      "name": "SOFT HYPHEN",
+      "action": "delete"
+    },
+    {
+      "cp": "U+180E",
+      "name": "MONGOLIAN VOWEL SEPARATOR",
+      "action": "delete"
+    },
+    {
+      "cp": "U+061C",
+      "name": "ARABIC LETTER MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200E",
+      "name": "LEFT-TO-RIGHT MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200F",
+      "name": "RIGHT-TO-LEFT MARK",
+      "action": "delete"
+    }
+  ],
+  "replacements": [
+    {
+      "from": "delve",
+      "to": "dig"
+    },
+    {
+      "from": "leverage",
+      "to": "use"
+    },
+    {
+      "from": "utilize",
+      "to": "use"
+    },
+    {
+      "from": "furthermore",
+      "to": "also"
+    },
+    {
+      "from": "moreover",
+      "to": "also"
+    },
+    {
+      "from": "in conclusion",
+      "to": ""
+    },
+    {
+      "from": "it's important to note",
+      "to": ""
+    },
+    {
+      "from": "it is important to note",
+      "to": ""
+    },
+    {
+      "from": "game-changer",
+      "to": ""
+    },
+    {
+      "from": "game changer",
+      "to": ""
+    },
+    {
+      "from": "revolutionize",
+      "to": "change"
+    },
+    {
+      "from": "unlock",
+      "to": "open"
+    },
+    {
+      "from": "elevate",
+      "to": "raise"
+    },
+    {
+      "from": "supercharge",
+      "to": "speed up"
+    },
+    {
+      "from": "seamless",
+      "to": "smooth"
+    },
+    {
+      "from": "robust",
+      "to": "strong"
+    },
+    {
+      "from": "cutting-edge",
+      "to": "new"
+    },
+    {
+      "from": "state-of-the-art",
+      "to": "new"
+    },
+    {
+      "from": "in today's fast-paced world",
+      "to": ""
+    },
+    {
+      "from": "in the world of",
+      "to": "in"
+    },
+    {
+      "from": "when it comes to",
+      "to": "for"
+    },
+    {
+      "from": "at the end of the day",
+      "to": ""
+    },
+    {
+      "from": "let's dive in",
+      "to": ""
+    },
+    {
+      "from": "lets dive in",
+      "to": ""
+    },
+    {
+      "from": "dive deep",
+      "to": "look closely"
+    },
+    {
+      "from": "deep dive",
+      "to": "close look"
+    },
+    {
+      "from": "harness",
+      "to": "use"
+    },
+    {
+      "from": "empower",
+      "to": "help"
+    },
+    {
+      "from": "foster",
+      "to": "build"
+    },
+    {
+      "from": "landscape",
+      "to": "field"
+    },
+    {
+      "from": "realm",
+      "to": "area"
+    },
+    {
+      "from": "tapestry",
+      "to": "mix"
+    },
+    {
+      "from": "testament",
+      "to": "proof"
+    },
+    {
+      "from": "showcase",
+      "to": "show"
+    },
+    {
+      "from": "highlight",
+      "to": "show"
+    },
+    {
+      "from": "crucial",
+      "to": "important"
+    },
+    {
+      "from": "pivotal",
+      "to": "important"
+    },
+    {
+      "from": "vital",
+      "to": "important"
+    },
+    {
+      "from": "essential",
+      "to": "needed"
+    },
+    {
+      "from": "comprehensive",
+      "to": "complete"
+    },
+    {
+      "from": "innovative",
+      "to": "new"
+    },
+    {
+      "from": "dynamic",
+      "to": "active"
+    },
+    {
+      "from": "synergy",
+      "to": ""
+    },
+    {
+      "from": "synergize",
+      "to": ""
+    },
+    {
+      "from": "holistic",
+      "to": "whole"
+    },
+    {
+      "from": "streamline",
+      "to": "simplify"
+    },
+    {
+      "from": "facilitate",
+      "to": "help"
+    },
+    {
+      "from": "endeavor",
+      "to": "try"
+    },
+    {
+      "from": "commence",
+      "to": "start"
+    },
+    {
+      "from": "terminate",
+      "to": "end"
+    },
+    {
+      "from": "approximately",
+      "to": "about"
+    },
+    {
+      "from": "numerous",
+      "to": "many"
+    },
+    {
+      "from": "sufficient",
+      "to": "enough"
+    },
+    {
+      "from": "prior to",
+      "to": "before"
+    },
+    {
+      "from": "in order to",
+      "to": "to"
+    },
+    {
+      "from": "due to the fact that",
+      "to": "because"
+    },
+    {
+      "from": "a wide range of",
+      "to": "many"
+    },
+    {
+      "from": "plays a key role",
+      "to": "matters"
+    },
+    {
+      "from": "plays a crucial role",
+      "to": "matters"
+    },
+    {
+      "from": "not only",
+      "to": ""
+    },
+    {
+      "from": "look no further",
+      "to": ""
+    },
+    {
+      "from": "say goodbye to",
+      "to": "drop"
+    },
+    {
+      "from": "take it to the next level",
+      "to": "improve it"
+    },
+    {
+      "from": "level up your",
+      "to": "improve your"
+    },
+    {
+      "from": "boost your",
+      "to": "raise your"
+    },
+    {
+      "from": "skyrocket",
+      "to": "rise"
+    },
+    {
+      "from": "explode your",
+      "to": "grow your"
+    },
+    {
+      "from": "secret sauce",
+      "to": "method"
+    },
+    {
+      "from": "hidden gem",
+      "to": ""
+    },
+    {
+      "from": "must-have",
+      "to": "useful"
+    },
+    {
+      "from": "ultimate guide",
+      "to": "guide"
+    },
+    {
+      "from": "everything you need to know",
+      "to": "what to know"
+    },
+    {
+      "from": "you won't believe",
+      "to": ""
+    },
+    {
+      "from": "mind-blowing",
+      "to": "surprising"
+    },
+    {
+      "from": "jaw-dropping",
+      "to": "surprising"
+    },
+    {
+      "from": "insane results",
+      "to": "results"
+    },
+    {
+      "from": "viral hack",
+      "to": "tactic"
+    },
+    {
+      "from": "algorithm hack",
+      "to": "tactic"
+    },
+    {
+      "from": "beat the algorithm",
+      "to": ""
+    },
+    {
+      "from": "smash that like button",
+      "to": ""
+    },
+    {
+      "from": "like and subscribe",
+      "to": ""
+    },
+    {
+      "from": "in this video we will",
+      "to": ""
+    },
+    {
+      "from": "welcome back to the channel",
+      "to": ""
+    },
+    {
+      "from": "hey guys",
+      "to": ""
+    },
+    {
+      "from": "without further ado",
+      "to": ""
+    },
+    {
+      "from": "make sure to subscribe",
+      "to": ""
+    },
+    {
+      "from": "ring the bell",
+      "to": ""
+    }
+  ],
+  "stock_phrases": [
+    "in conclusion",
+    "it's important to note",
+    "it is important to note",
+    "game-changer",
+    "game changer",
+    "in today's fast-paced world",
+    "at the end of the day",
+    "let's dive in",
+    "lets dive in",
+    "synergy",
+    "synergize",
+    "not only",
+    "look no further",
+    "hidden gem",
+    "you won't believe",
+    "beat the algorithm",
+    "smash that like button",
+    "like and subscribe",
+    "in this video we will",
+    "welcome back to the channel",
+    "hey guys",
+    "without further ado",
+    "make sure to subscribe",
+    "ring the bell"
+  ]
+}

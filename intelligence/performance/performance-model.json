@@ -1,0 +1,55 @@
+{
+  "$comment": "What each metric actually means, as a reading aid for the user's own numbers. It assigns no platform weights and predicts nothing.",
+  "version": "1.0.0",
+  "principle": "Compare your rows to each other. A lever is only 'weak' against your own other levers, on your own videos, with enough rows to say so. CTR and retention figures are only ever the ones you copied from your own analytics.",
+  "levers": {
+    "impressions": {
+      "signal": "impressions, as shown in your analytics",
+      "means": "How often the packaging was shown. Context for CTR, not a goal by itself.",
+      "next_lever_if_weak": "Topic and packaging clarity, before anything else."
+    },
+    "ctr": {
+      "signal": "click-through rate, as shown in your analytics",
+      "means": "How often shown packaging earned the click, for your audience and traffic mix.",
+      "next_lever_if_weak": "Title and thumbnail as one promise; check the weakest packaging component first."
+    },
+    "retention": {
+      "signal": "average view duration and the retention graph, as shown to you",
+      "means": "Whether the opening confirmed the promise and the middle kept paying it.",
+      "next_lever_if_weak": "Opening lines and chapter escalation, before topic."
+    },
+    "watch_time": {
+      "signal": "watch hours, as shown to you",
+      "means": "Total time earned; a product of clicks and retention, not a separate skill.",
+      "next_lever_if_weak": "Fix CTR or retention, whichever lever is weaker on your rows."
+    },
+    "comment": {
+      "signal": "comments per view",
+      "means": "The video gave viewers something to say: a question, a disagreement, a gap.",
+      "next_lever_if_weak": "A point of view worth arguing with, and one clear question."
+    },
+    "share": {
+      "signal": "shares per view",
+      "means": "A viewer sent it to one specific person.",
+      "next_lever_if_weak": "Name the person it is for, inside the video."
+    },
+    "subscribe": {
+      "signal": "subscribers gained per view, where shown",
+      "means": "The viewer bought the series, not the video.",
+      "next_lever_if_weak": "A named series and a channel page that keeps the promise."
+    }
+  },
+  "sample_rules": [
+    "Under five rows, describe; do not conclude.",
+    "A format needs at least three rows before it can 'win' against another format.",
+    "Correlation between packaging score and CTR on your rows is a hint about your packaging, not a law.",
+    "One outlier video is a story, not a strategy. Check what it shares with the next best.",
+    "Never compare your CTR to a benchmark from a blog. Traffic source mix makes such comparisons meaningless, and no published benchmark exists for your niche."
+  ],
+  "reading_order": [
+    "weakest lever",
+    "format medians",
+    "packaging score correlation",
+    "the one next video this suggests"
+  ]
+}

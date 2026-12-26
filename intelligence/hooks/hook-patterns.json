@@ -1,0 +1,110 @@
+{
+  "$comment": "Hook patterns by surface and by the kind of curiosity they open. A decision aid, not a formula book. Use it to work out WHICH kind of hook the video needs, then write it in the user's own words. tools/hookscore.py measures the result; this file says what to reach for.",
+  "version": "1.0.0",
+  "principle": "On YouTube the hook is a relay: thumbnail and title earn the click, the first spoken lines confirm the promise, and the first chapter pays part of it. A break anywhere in the relay spends the viewer the previous stage earned.",
+  "by_surface": {
+    "title": {
+      "window": "one line a stranger understands without context",
+      "note": "Specific beats clever. The search words and the curiosity gap share the same line.",
+      "reach_for": [
+        "cost",
+        "contradiction",
+        "number",
+        "question"
+      ]
+    },
+    "thumbnail_text": {
+      "window": "three words or fewer",
+      "note": "Shows what the title cannot say. Never a copy of the title, readable at small size.",
+      "reach_for": [
+        "result",
+        "before-and-after",
+        "warning"
+      ]
+    },
+    "opening_line": {
+      "window": "the first sentence spoken",
+      "note": "Confirms the title promise and opens the first loop. No greeting, no channel intro.",
+      "reach_for": [
+        "confession",
+        "demonstration",
+        "stakes"
+      ]
+    },
+    "shorts_opening": {
+      "window": "first second, spoken and on screen",
+      "note": "A Short is decided before the second sentence. Start mid-action or mid-claim.",
+      "reach_for": [
+        "negative-command",
+        "number",
+        "gap"
+      ]
+    },
+    "live_opening": {
+      "window": "the sentence a joining viewer hears, repeated as people arrive",
+      "note": "LIVE viewers join mid-stream. The opening is a loop: what this is, who it is for, what happens next.",
+      "reach_for": [
+        "promise",
+        "question",
+        "demonstration"
+      ]
+    },
+    "community_post": {
+      "window": "one question or one image plus one line",
+      "note": "A poll or question that the next video will answer. Research disguised as conversation.",
+      "reach_for": [
+        "question",
+        "choice",
+        "gap"
+      ]
+    }
+  },
+  "curiosity_types": {
+    "gap": {
+      "what_it_does": "Names something is missing without saying what.",
+      "example": "Nobody tells you this about your first 30 videos",
+      "risk": "The gap must close inside the video. An open loop that never closes is bait."
+    },
+    "contradiction": {
+      "what_it_does": "States something the viewer believes is false.",
+      "example": "Your first 30 videos are supposed to flop",
+      "risk": "It has to be true, or the video spends its credibility in the opening."
+    },
+    "cost": {
+      "what_it_does": "Puts a price on the mistake.",
+      "example": "Two years of billing for formatting",
+      "risk": "The number must be the user's own. Never a plausible placeholder."
+    },
+    "confession": {
+      "what_it_does": "Admits something the viewer would not admit.",
+      "example": "I billed four hours a week for formatting",
+      "risk": "A confession without a lesson is a diary entry, not a video."
+    },
+    "number": {
+      "what_it_does": "Puts a specific figure where a vague one would go.",
+      "example": "5 hours became 20 minutes",
+      "risk": "The number has to be real. An invented round number is the most common fabrication in this pack."
+    },
+    "question": {
+      "what_it_does": "Asks something the viewer wants answered about themselves.",
+      "example": "Why does your retention die at minute two?",
+      "risk": "The video must answer it, not ask three more questions."
+    },
+    "negative_command": {
+      "what_it_does": "Tells the viewer to stop doing the thing they are doing.",
+      "example": "Stop opening with your channel intro",
+      "risk": "Only works when the stopped thing is common and the replacement follows immediately."
+    },
+    "demonstration": {
+      "what_it_does": "Shows the result before explaining it.",
+      "example": "Watch this title fix itself",
+      "risk": "The demonstration must be real and repeatable by the viewer, not staged."
+    }
+  },
+  "checks": [
+    "Title, thumbnail text and opening line written separately, as one promise.",
+    "No greeting, no channel intro, no 'in this video we will'.",
+    "The promise is delivered inside the video, early enough to feel paid.",
+    "A stranger in the niche could not publish this title unchanged."
+  ]
+}

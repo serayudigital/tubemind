@@ -1,0 +1,287 @@
+{
+  "$comment": "Component weights for the seven TubeMind scores. Every score is an estimate of quality against written criteria, NOT a prediction of how YouTube will distribute the video or what CTR it will earn.",
+  "version": "1.0.0",
+  "scores": {
+    "packaging": {
+      "label": "Packaging Score",
+      "weight": 0.3,
+      "components": {
+        "promise": {
+          "label": "PROMISE",
+          "weight": 0.3,
+          "basis": "Title and thumbnail make one clear promise a stranger understands at small size."
+        },
+        "specificity": {
+          "label": "SPECIFICITY",
+          "weight": 0.25,
+          "basis": "A number, a name, or a concrete noun. Abstract titles score zero here."
+        },
+        "curiosity": {
+          "label": "CURIOSITY",
+          "weight": 0.2,
+          "basis": "A gap the viewer wants closed, without hiding what the video is about."
+        },
+        "thumbnail_text": {
+          "label": "THUMBNAIL TEXT",
+          "weight": 0.15,
+          "basis": "Three words or fewer, not a copy of the title, readable at postage-stamp size."
+        },
+        "honesty": {
+          "label": "HONESTY",
+          "weight": 0.1,
+          "basis": "The video delivers the promise, early enough that the click feels paid."
+        }
+      },
+      "ceiling_rule": "The weakest component caps the score. A promise the video does not keep caps packaging at 25, however clickable it looks.",
+      "measured": "Not measured against platform data. The packaging score is a checklist with weights: it kills vague titles, it does not pick winners among good ones."
+    },
+    "content": {
+      "label": "Content Score",
+      "weight": 0.25,
+      "components": {
+        "value": {
+          "label": "VALUE",
+          "weight": 0.35,
+          "basis": "Does the viewer learn or get something they could not get elsewhere?"
+        },
+        "clarity": {
+          "label": "CLARITY",
+          "weight": 0.3,
+          "basis": "One idea per section. Could a stranger repeat the structure back?"
+        },
+        "originality": {
+          "label": "ORIGINALITY",
+          "weight": 0.2,
+          "basis": "A position, a specific experience, or a number that is not stock."
+        },
+        "structure": {
+          "label": "STRUCTURE",
+          "weight": 0.15,
+          "basis": "Promise, opening loop, chapters that escalate, payoff, bridge to the next video."
+        }
+      },
+      "ceiling_rule": "A draft with no concrete detail cannot score above 40, whatever else it does well."
+    },
+    "retention": {
+      "label": "Retention Score",
+      "weight": 0.15,
+      "components": {
+        "opening": {
+          "label": "OPENING",
+          "weight": 0.3,
+          "basis": "The first lines confirm the title promise and open a loop. No intro, no greeting."
+        },
+        "pacing": {
+          "label": "PACING",
+          "weight": 0.25,
+          "basis": "Sections change before they repeat. A static stretch is where people leave."
+        },
+        "open_loops": {
+          "label": "OPEN LOOPS",
+          "weight": 0.25,
+          "basis": "Something named early resolves later, and every loop does resolve."
+        },
+        "payoff": {
+          "label": "PAYOFF",
+          "weight": 0.2,
+          "basis": "The promised thing is delivered in the form promised, before the end."
+        }
+      },
+      "ceiling_rule": "An opening that spends its first lines on greeting or channel intro caps retention at 50."
+    },
+    "engagement": {
+      "label": "Engagement Score",
+      "weight": 0.1,
+      "components": {
+        "discussion": {
+          "label": "DISCUSSION",
+          "weight": 0.3,
+          "basis": "Is there a point of view somebody would argue with in the comments?"
+        },
+        "relevance": {
+          "label": "RELEVANCE",
+          "weight": 0.3,
+          "basis": "Does it speak to the stated audience, not to everyone?"
+        },
+        "interaction": {
+          "label": "INTERACTION",
+          "weight": 0.25,
+          "basis": "One primary ask, and it is the right ask for this video's job."
+        },
+        "shareability": {
+          "label": "SHAREABLE",
+          "weight": 0.15,
+          "basis": "Would somebody send this to one specific person?"
+        }
+      },
+      "ceiling_rule": "More than one primary ask caps engagement at 50. Two asks is the same as none."
+    },
+    "search": {
+      "label": "Search Score",
+      "weight": 0.08,
+      "components": {
+        "keyword": {
+          "label": "KEYWORD",
+          "weight": 0.35,
+          "basis": "Words a viewer would type are present in the title and description, not only in hashtags."
+        },
+        "topic_relevance": {
+          "label": "TOPIC RELEVANCE",
+          "weight": 0.3,
+          "basis": "Does the video actually answer what the searcher typed?"
+        },
+        "discoverability": {
+          "label": "DISCOVERABILITY",
+          "weight": 0.2,
+          "basis": "Search terms appear early in the title and the first description lines."
+        },
+        "naturalness": {
+          "label": "NATURALNESS",
+          "weight": 0.15,
+          "basis": "Search terms read as language. Keyword stuffing is a penalty, not a boost."
+        }
+      },
+      "ceiling_rule": "Hashtag stuffing does not raise the search score. It caps it at 40."
+    },
+    "brand": {
+      "label": "Brand Score",
+      "weight": 0.07,
+      "components": {
+        "voice": {
+          "label": "VOICE",
+          "weight": 0.35,
+          "basis": "Matches the voice profile: pace, contractions, register, words used and avoided."
+        },
+        "consistency": {
+          "label": "CONSISTENCY",
+          "weight": 0.25,
+          "basis": "Sounds like the same channel as the last five videos."
+        },
+        "positioning": {
+          "label": "POSITIONING",
+          "weight": 0.25,
+          "basis": "Reinforces the stated position rather than drifting."
+        },
+        "claims_safety": {
+          "label": "CLAIMS SAFETY",
+          "weight": 0.15,
+          "basis": "No claim outside the allowed set. No fabricated number."
+        }
+      },
+      "ceiling_rule": "A prohibited claim scores the brand dimension 0. A never-say word caps it at 40. An unfilled placeholder caps it at 30. Each also trips a FAIL override, so the tool exits non-zero."
+    },
+    "conversion": {
+      "label": "Conversion Score",
+      "weight": 0.05,
+      "components": {
+        "cta": {
+          "label": "CTA",
+          "weight": 0.35,
+          "basis": "One clear next step that matches the video's job."
+        },
+        "intent": {
+          "label": "INTENT",
+          "weight": 0.3,
+          "basis": "The audience is in a deciding frame, not only a browsing frame."
+        },
+        "audience_fit": {
+          "label": "AUDIENCE FIT",
+          "weight": 0.2,
+          "basis": "The ask suits this specific segment."
+        },
+        "path": {
+          "label": "PATH",
+          "weight": 0.15,
+          "basis": "The next step is frictionless: next video, playlist, description link, named plainly."
+        }
+      },
+      "ceiling_rule": "A video with no ask cannot score above 30 on conversion."
+    }
+  },
+  "overrides": [
+    {
+      "id": "unfilled-placeholder",
+      "applies_to": [
+        "brand",
+        "content"
+      ],
+      "when": "The draft still contains a {{placeholder}} the user has not supplied.",
+      "effect": "FAIL",
+      "message": "Unfilled placeholder. Ask the user for the real value, or cut the sentence."
+    },
+    {
+      "id": "no-fabricated-metrics",
+      "applies_to": [
+        "brand",
+        "content"
+      ],
+      "when": "A number, outcome, client or name appears that the user has not supplied.",
+      "effect": "FAIL",
+      "message": "Fabricated metric. Replace with {{your number}} and flag it. The script cannot detect this; the model reports it."
+    },
+    {
+      "id": "prohibited-claim",
+      "applies_to": [
+        "brand",
+        "conversion"
+      ],
+      "when": "A phrase from prohibited-claims.md appears in the draft.",
+      "effect": "FAIL",
+      "message": "Claim is outside the approved set. Remove it."
+    },
+    {
+      "id": "off-voice",
+      "applies_to": [
+        "brand"
+      ],
+      "when": "The draft uses a word listed under 'Words I would never say out loud'.",
+      "effect": "FAIL",
+      "message": "Word is off-limits for this brand."
+    },
+    {
+      "id": "greeting-opener",
+      "applies_to": [
+        "retention",
+        "packaging"
+      ],
+      "when": "The first line greets or introduces the channel instead of confirming the promise.",
+      "effect": "WARN",
+      "message": "Start at the payoff's doorstep. Cut the greeting."
+    },
+    {
+      "id": "hashtag-stuffing",
+      "applies_to": [
+        "search"
+      ],
+      "when": "The description carries a wall of hashtags instead of sentences.",
+      "effect": "WARN",
+      "message": "Hashtags are labels. Keep a few specific ones and write the description."
+    }
+  ],
+  "verdicts": {
+    "STRONG": {
+      "min": 75,
+      "note": "Ready to film or publish."
+    },
+    "SOLID": {
+      "min": 60,
+      "note": "Usable. Fix the weakest component if there is time."
+    },
+    "REVISE": {
+      "min": 40,
+      "note": "Rewrite the weakest component before filming."
+    },
+    "WEAK": {
+      "min": 0,
+      "note": "Do not film yet. Start from the weakest component."
+    }
+  },
+  "output_contract": [
+    "Overall score per dimension.",
+    "Score and detail for every component.",
+    "The weakest component, named.",
+    "A concrete fix for the weakest component.",
+    "A revised version of that component, not the whole draft.",
+    "Any FAIL overrides, listed separately."
+  ]
+}

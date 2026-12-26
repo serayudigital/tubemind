@@ -1,0 +1,44 @@
+{
+  "$comment": "What a trend is and how it decays, for trends the user collected by hand. No scraping, no trend database, no claim about what the platform is pushing.",
+  "version": "1.0.0",
+  "principle": "A trend is borrowed attention with a decay date. The question is never 'is it trending' but 'does it still have room for my version, in my pillar, before it decays'.",
+  "trend_types": {
+    "topic": {
+      "what_it_is": "A question or event many channels are answering at once.",
+      "decays": "With the news cycle; late answers read as copies.",
+      "fit_test": "Do you have proof or experience the early answers lacked?"
+    },
+    "format": {
+      "what_it_is": "A repeatable structure: a challenge shape, a review shape, a documentary shape.",
+      "decays": "Slower than a topic; formats become grammar.",
+      "fit_test": "Can the format carry your one true thing without bending it?"
+    },
+    "search_surge": {
+      "what_it_is": "A phrase viewers suddenly type, around a release, season or event.",
+      "decays": "When the event passes; the video may still serve search afterwards.",
+      "fit_test": "Will this video still answer the phrase in six months?"
+    },
+    "meme": {
+      "what_it_is": "A joke structure the audience already knows.",
+      "decays": "Fastest of all; the second wave is the joke about the joke.",
+      "fit_test": "Is it funny in your voice, or only recognizable?"
+    },
+    "series_wave": {
+      "what_it_is": "Many channels starting the same numbered series at once.",
+      "decays": "When every niche has its version; the first credible one keeps the name.",
+      "fit_test": "Can you finish the series, or only start it?"
+    }
+  },
+  "signals_to_collect": [
+    "How many channels in your niche covered it this week, counted by you.",
+    "Whether channels your size, not only large ones, are covering it.",
+    "Whether comments still ask questions or only repeat the joke.",
+    "Whether your pillar fit is natural or forced."
+  ],
+  "ranking": "tools/trend_analyzer.py ranks collected trends on crowding, freshness, momentum and pillar fit, and names the weakest component of each. It compares your rows to each other; it has no external benchmark.",
+  "refusals": [
+    "No scraping trend pages, search suggestions or other channels.",
+    "No claim that a trend will perform. Fit and timing are judgments, labeled as such.",
+    "No trend that requires a prohibited claim to join."
+  ]
+}

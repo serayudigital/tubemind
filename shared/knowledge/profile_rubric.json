@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Eleven items for a channel page audit. Score each honestly; a generous score helps nobody. The weighting is deliberate: the thumbnail grid and title clarity are worth more than decoration, because they are what a stranger arriving from one video processes before deciding to subscribe.",
+  "items": [
+    {
+      "id": "channel_name",
+      "points": 10,
+      "full_marks": "The channel name and handle say who or what this is, in words a viewer can repeat.",
+      "common_fail": "A name that needs explaining, or handle and name that disagree."
+    },
+    {
+      "id": "banner_promise",
+      "points": 10,
+      "full_marks": "The banner states who the channel is for, what it makes, and the upload rhythm if there is one.",
+      "common_fail": "Decoration with no promise, or text cropped on mobile."
+    },
+    {
+      "id": "about_text",
+      "points": 8,
+      "full_marks": "The about section names the audience, the pillars, and one proof, as sentences.",
+      "common_fail": "Keyword soup, or blank."
+    },
+    {
+      "id": "trailer_or_featured",
+      "points": 10,
+      "full_marks": "A trailer or featured video answers 'what is this channel' for a stranger in under a minute of watching.",
+      "common_fail": "Nothing featured, or the oldest video by default."
+    },
+    {
+      "id": "thumbnail_grid",
+      "points": 12,
+      "full_marks": "Recent thumbnails read as one channel at small size: one focal point, three words or fewer, consistent style.",
+      "common_fail": "Twelve thumbnails that look like twelve channels."
+    },
+    {
+      "id": "title_clarity",
+      "points": 12,
+      "full_marks": "Recent titles make specific promises a stranger understands without context.",
+      "common_fail": "Topic labels instead of promises: 'Update', 'My thoughts', 'Part 4'."
+    },
+    {
+      "id": "playlists_series",
+      "points": 10,
+      "full_marks": "Playlists group videos into a binge path with an order and a promise.",
+      "common_fail": "Loose videos with part numbers and no grouping."
+    },
+    {
+      "id": "opening_lines",
+      "points": 10,
+      "full_marks": "Recent videos confirm the title promise in the opening lines, no intro or greeting.",
+      "common_fail": "Channel intro, greeting, or background before the topic."
+    },
+    {
+      "id": "community_presence",
+      "points": 8,
+      "full_marks": "Comments are answered, a useful comment is pinned, and questions become videos.",
+      "common_fail": "Comments unanswered, or only heart emojis."
+    },
+    {
+      "id": "path_to_offer",
+      "points": 6,
+      "full_marks": "One clear path from channel to offer: description link, store, membership, or none yet and honest about it.",
+      "common_fail": "Three competing paths, or a dead link."
+    },
+    {
+      "id": "consistency",
+      "points": 4,
+      "full_marks": "Recent uploads serve the stated pillars in the stated voice.",
+      "common_fail": "Topic and voice change every upload."
+    }
+  ]
+}
